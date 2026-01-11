@@ -1,0 +1,20 @@
+{
+  "Records": [
+    {
+      "messageId": "test-001",
+      "receiptHandle": "test-receipt-handle",
+      "body": "{\"message_type\":\"login\",\"channels\":\"email-cellphone\",\"patient_email\":\"9EI_Dp_Up5Gnh1-ylUEObmSfiBdsVZdqw6EPOuCPOe973RClv-fLgquBqQo\",\"cellphone\":\"zQNgXLVawJQMyZlZRs06qPBnAPv2836JEfg4c0D-Zzr8SwK5JRNQeSI\",\"patient_name\":\"CplfGhThZ2dVNbaWQP4EY6-Ju8Q9gb0UeSowa_JEKopRxpM9rqrOJw\",\"date_hour\":\"2025-12-02 04:41:44\",\"ip\":\"103.219.169.230\",\"geographic_location\":\"Bogotá, Colombia\",\"ses_verified\":true}",
+      "attributes": {
+        "ApproximateReceiveCount": "1",
+        "SentTimestamp": "1640995200000",
+        "SenderId": "123456789012",
+        "ApproximateFirstReceiveTimestamp": "1640995200000"
+      },
+      "messageAttributes": {},
+      "md5OfBody": "test-md5",
+      "eventSource": "aws:sqs",
+      "eventSourceARN": "arn:aws:sqs:us-east-1:123456789012:test-queue",
+      "awsRegion": "us-east-1"
+    }
+  ]
+}
